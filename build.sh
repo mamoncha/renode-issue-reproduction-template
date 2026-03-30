@@ -2,4 +2,4 @@
 set -x
 set -e
 
-echo "This is my build artifact" > artifacts/build-result
+echo "No build step required -- test uses inline assembly" > artifacts/build-result
